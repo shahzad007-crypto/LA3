@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI & Robotics Listening Quiz for Beginners</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght=400;700;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Ticks/Crosses -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fb;
+        }
+        /* Required 32px Bold Font for Score */
+        .score-display {
+            font-size: 32px;
+            font-weight: 900;
+        }
+        .section-header {
+            border-left: 6px solid #f97316; /* Orange border */
+        }
+        /* Custom styling for True/False buttons */
+        input[type="radio"]:checked + label {
+            border-color: #f97316;
+            background-color: #ffedd5;
+            color: #f97316;
+            box-shadow: 0 0 0 2px #f97316;
+        }
+        .correct-label {
+            background-color: #d1fae5 !important; /* Green 100 */
+            border-color: #34d399 !important; /* Green 400 */
+        }
+        .incorrect-label {
+            background-color: #fee2e2 !important; /* Red 100 */
+            border-color: #f87171 !important; /* Red 400 */
+        }
+        .quiz-card {
+            max-width: 4xl;
+            margin-left: auto;
+            margin-right: auto;
+            background-color: white;
+            padding: 2.5rem;
+            border-radius: 1rem;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .yt-embed {
+            aspect-ratio: 16 / 9;
+            width: 100%;
+            border-radius: 0.5rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <div class="quiz-card space-y-8">
+
+        <!-- Header and Score Display -->
+        <header class="text-center mb-8 border-b pb-4">
+            <h1 class="text-3xl font-bold text-gray-800">AI & Robotics Listening Quiz for Beginners</h1>
+            <p class="text-gray-500 mt-1">Watch the video below, then answer the 25 comprehension questions. (1 Mark Each)</p>
+            <div id="score-container" class="mt-4 p-4 bg-orange-50 rounded-xl hidden border-2 border-orange-200">
+                <span id="score-text" class="text-orange-700 score-display">
+                    0 / 25
+                </span>
+            </div>
+        </header>
+
+        <!-- YouTube Video Embed -->
+        <div class="audio-container mb-8">
+            <h2 class="text-xl font-semibold text-gray-700 mb-4 text-center">Video Source: Introduction to AI</h2>
+            <div class="yt-embed">
+                <!-- Embedded Video ID: Yq0QkCxoTHM (Google's AI Course in 10 minutes) -->
+                <iframe 
+                    width="100%" 
+                    height="100%" 
+                    src="https://www.youtube.com/embed/Yq0QkCxoTHM" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen
+                    class="yt-embed"
+                ></iframe>
+            </div>
+            <p class="text-sm text-center text-gray-500 mt-4">**Tip for weak listeners:** Click the gear icon (⚙️) on the video player and choose **"Playback speed"** to slow the video down (e.g., 0.75x).</p>
+        </div>
+        
+        <form id="listening-quiz-form" class="space-y-10">
+
+            <!-- Section 1: AI and Machine Learning Overview (00:00 - 01:25) -->
+            <div id="section-1" class="section-container">
+                <div class="section-header px-4 py-2 bg-gray-50 rounded-r-lg shadow-sm mb-6">
+                    <h2 class="text-xl font-semibold text-gray-700">Part 1: Basic Definitions</h2>
+                    <p class="text-sm text-gray-500">Focus on the video segment from **[00:00 - 01:25]** (Questions 1-5)</p>
+                </div>
+                <!-- Questions 1-5 will be inserted here -->
+            </div>
+
+            <!-- Section 2: Supervised and Unsupervised Learning (01:25 - 03:32) -->
+            <div id="section-2" class="section-container">
+                <div class="section-header px-4 py-2 bg-gray-50 rounded-r-lg shadow-sm mb-6">
+                    <h2 class="text-xl font-semibold text-gray-700">Part 2: Machine Learning Models</h2>
+                    <p class="text-sm text-gray-500">Focus on the video segment from **[01:25 - 03:32]** (Questions 6-13)</p>
+                </div>
+                <!-- Questions 6-13 will be inserted here -->
+            </div>
+
+            <!-- Section 3: Deep Learning and Generative Models (03:32 - 05:55) -->
+            <div id="section-3" class="section-container">
+                <div class="section-header px-4 py-2 bg-gray-50 rounded-r-lg shadow-sm mb-6">
+                    <h2 class="text-xl font-semibold text-gray-700">Part 3: Advanced Concepts</h2>
+                    <p class="text-sm text-gray-500">Focus on the video segment from **[03:32 - 05:55]** (Questions 14-20)</p>
+                </div>
+                <!-- Questions 14-20 will be inserted here -->
+            </div>
+            
+            <!-- Section 4: Model Types and LLMs (05:55 - End) -->
+            <div id="section-4" class="section-container">
+                <div class="section-header px-4 py-2 bg-gray-50 rounded-r-lg shadow-sm mb-6">
+                    <h2 class="text-xl font-semibold text-gray-700">Part 4: LLMs and Fine-Tuning</h2>
+                    <p class="text-sm text-gray-500">Focus on the video segment from **[05:55 - End]** (Questions 21-25)</p>
+                </div>
+                <!-- Questions 21-25 will be inserted here -->
+            </div>
+
+
+            <!-- Submission Button -->
+            <div class="flex justify-center pt-8">
+                <button type="submit" id="submit-button" class="px-8 py-3 bg-orange-600 text-white font-bold text-lg rounded-full shadow-lg hover:bg-orange-700 transition duration-300 transform hover:scale-105">
+                    Submit Answers (Get Your Score)
+                </button>
+            </div>
+        </form>
+
+    </div>
+
+    <script>
+        // --- Quiz Data Structure (25 Questions) ---
+        const questionsData = [
+            // Part 1: Basic Definitions (00:00 - 01:25) - 5 Questions
+            { id: 1, type: 'fitb', text: "Artificial Intelligence (AI) is an entire **[field]** of study, like physics.", answer: 'field', section: 1, time: '0:39' },
+            { id: 2, type: 'fitb', text: "**[Machine]** learning is a subfield (smaller part) of Artificial Intelligence (AI).", answer: 'Machine', section: 1, time: '0:44' },
+            { id: 3, type: 'tf', text: "True or False: Deep learning is a bigger field of study than machine learning.", answer: 'False', section: 1, time: '0:53' },
+            { id: 4, type: 'fitb', text: "Large Language Models (LLMs) fall under the category of **[deep]** learning.", answer: 'deep', section: 1, time: '0:58' },
+            { id: 5, type: 'fitb', text: "The technology that powers ChatGPT and Google Bard is at the intersection of generative models and **[LLMs]**.", answer: 'LLMs', section: 1, time: '1:07' },
+            
+            // Part 2: Machine Learning Models (01:25 - 03:32) - 8 Questions
+            { id: 6, type: 'fitb', text: "Machine learning uses input data to train a **[model]**.", answer: 'model', section: 2, time: '1:32' },
+            { id: 7, type: 'fitb', text: "A trained model can then make **[predictions]** based on new data.", answer: 'predictions', section: 2, time: '1:39' },
+            { id: 8, type: 'tf', text: "True or False: The two most common types of machine learning are generative and discriminative models.", answer: 'False', section: 2, time: '1:50' },
+            { id: 9, type: 'fitb', text: "**[Supervised]** models are models that use data that has already been labeled (named/identified).", answer: 'Supervised', section: 2, time: '1:58' },
+            { id: 10, type: 'fitb', text: "In the restaurant example, the delivery order was marked with a **[yellow]** dot.", answer: 'yellow', section: 2, time: '2:13' },
+            { id: 11, type: 'tf', text: "True or False: Unsupervised learning models look at the raw data to see if it naturally falls into groups.", answer: 'True', section: 2, time: '2:25' },
+            { id: 12, type: 'fitb', text: "The employment example showed a graph plotting employee income against their **[tenure]** (years of work).", answer: 'tenure', section: 2, time: '2:32' },
+            { id: 13, type: 'fitb', text: "Supervised models will compare its prediction to the training data to try and close the **[gap]** (difference).", answer: 'gap', section: 2, time: '3:10' },
+
+            // Part 3: Advanced Concepts (03:32 - 05:55) - 7 Questions
+            { id: 14, type: 'fitb', text: "Deep learning uses a type of network called artificial **[neural]** networks.", answer: 'neural', section: 3, time: '3:32' },
+            { id: 15, type: 'tf', text: "True or False: Artificial neural networks are inspired by a bird's brain.", answer: 'False', section: 3, time: '3:40' },
+            { id: 16, type: 'fitb', text: "**[Semisupervised]** learning uses a small amount of labeled data and a large amount of unlabeled data.", answer: 'Semisupervised', section: 3, time: '3:52' },
+            { id: 17, type: 'fitb', text: "A bank uses deep learning models to detect **[fraud]** (fake/bad transactions) from transactions.", answer: 'fraud', section: 3, time: '4:05' },
+            { id: 18, type: 'fitb', text: "Discriminative models only have the ability to **[classify]** data points, for example: cat or dog.", answer: 'classify', section: 3, time: '4:46' },
+            { id: 19, type: 'fitb', text: "Generative models look for **[patterns]** in the training data and then create something completely new.", answer: 'patterns', section: 3, time: '5:21' },
+            { id: 20, type: 'tf', text: "True or False: If the output of a model is a probability (number), it is considered Generative AI (Gen AI).", answer: 'False', section: 3, time: '5:55' },
+
+            // Part 4: Model Types and LLMs (05:55 - End) - 5 Questions
+            { id: 21, type: 'fitb', text: "Text-to-image models like Midjourney and DALL-E can generate images and also **[edit]** images.", answer: 'edit', section: 4, time: '6:32' },
+            { id: 22, type: 'fitb', text: "**[Text to video]** models can generate and edit video footage.", answer: 'Text to video', section: 4, time: '6:40' },
+            { id: 23, type: 'fitb', text: "LLMs are generally **[pre-trained]** with a very large set of data before being fine-tuned.", answer: 'pre-trained', section: 4, time: '7:23' },
+            { id: 24, type: 'tf', text: "True or False: A dog trained for basic commands like 'sit' and 'stay' is an example of a specialist model.", answer: 'False', section: 4, time: '7:29' },
+            { id: 25, type: 'fitb', text: "A hospital can **[fine-tune]** a pre-trained LLM with its own medical data to improve diagnostic accuracy.", answer: 'fine-tune', section: 4, time: '8:18' },
+        ];
+
+
+        const form = document.getElementById('listening-quiz-form');
+        const scoreContainer = document.getElementById('score-container');
+        const scoreText = document.getElementById('score-text');
+        const submitButton = document.getElementById('submit-button');
+        const totalQuestions = questionsData.length;
+        let isSubmitted = false;
+
+
+        // Utility to normalize answers (case-insensitive, ignores spaces and symbols)
+        const normalizeAnswer = (answer) => {
+            if (answer === null || answer === undefined) return '';
+            // Lowercase, remove all non-alphanumeric characters (except $) and spaces
+            let normalized = String(answer).toLowerCase().replace(/[^a-z0-9$]+/g, ''); 
+            return normalized.trim();
+        };
+        
+        // Function to create the HTML for a single question
+        const createQuestionElement = (q) => {
+            const questionDiv = document.createElement('div');
+            questionDiv.id = `q-${q.id}`;
+            questionDiv.className = 'p-4 border border-gray-200 rounded-lg mb-4 bg-white shadow-md transition duration-150';
+
+            let inputHtml = '';
+            // Replace bracketed answer with a blank line for Fill-in-the-Blank display
+            let displayQuestionText = q.text.replace(/\[[^\]]+\]/g, '_______');
+
+            if (q.type === 'fitb') {
+                inputHtml = `
+                    <input type="text" name="answer-${q.id}" class="w-full mt-2 p-2 border border-gray-300 rounded-md focus:ring-orange-500 focus:border-orange-500 text-sm" placeholder="Write your answer here">
+                `;
+            } else if (q.type === 'tf') {
+                inputHtml = `
+                    <div class="flex space-x-6 mt-3">
+                        <input type="radio" id="q${q.id}-t" name="answer-${q.id}" value="True" class="hidden">
+                        <label for="q${q.id}-t" class="cursor-pointer px-5 py-2 border-2 border-gray-300 text-gray-700 font-medium rounded-full transition duration-150 hover:border-orange-500">True</label>
+                        <input type="radio" id="q${q.id}-f" name="answer-${q.id}" value="False" class="hidden">
+                        <label for="q${q.id}-f" class="cursor-pointer px-5 py-2 border-2 border-gray-300 text-gray-700 font-medium rounded-full transition duration-150 hover:border-orange-500">False</label>
+                    </div>
+                `;
+            } 
+
+            questionDiv.innerHTML = `
+                <div class="flex items-start">
+                    <span class="font-bold text-lg text-orange-600 mr-3">${q.id}.</span>
+                    <div class="flex-grow">
+                        <p class="text-gray-800 font-medium mb-2">${displayQuestionText}</p>
+                        ${inputHtml}
+                    </div>
+                    <span id="feedback-${q.id}" class="text-xl ml-4 pt-1 opacity-0 transition duration-300" style="min-width: 25px;"></span>
+                </div>
+                <p id="correct-answer-${q.id}" class="text-sm italic mt-2 hidden"></p>
+            `;
+
+            return questionDiv;
+        };
+
+        // Function to render all questions into the form, placing them in their correct sections
+        const renderQuestions = () => {
+            questionsData.forEach(q => {
+                const sectionContainer = document.getElementById(`section-${q.section}`);
+                if (sectionContainer) {
+                    sectionContainer.appendChild(createQuestionElement(q));
+                }
+            });
+        };
+
+        // Grading logic
+        const checkAnswers = (event) => {
+            event.preventDefault();
+            if (isSubmitted) return; 
+
+            let correctCount = 0;
+
+            questionsData.forEach(q => {
+                const questionElement = document.getElementById(`q-${q.id}`);
+                const feedbackSpan = document.getElementById(`feedback-${q.id}`);
+                const correctAnswerP = document.getElementById(`correct-answer-${q.id}`);
+
+                let userAnswer = null;
+                const inputName = `answer-${q.id}`;
+
+                if (q.type === 'tf') {
+                    const selectedRadio = form.querySelector(`input[name="${inputName}"]:checked`);
+                    userAnswer = selectedRadio ? selectedRadio.value : null;
+                } else if (q.type === 'fitb') {
+                    const textInput = form.querySelector(`input[name="${inputName}"]`);
+                    userAnswer = textInput ? textInput.value : null;
+                }
+
+                const isAnswered = userAnswer !== null && userAnswer.trim() !== '';
+                const normalizedUserAnswer = normalizeAnswer(userAnswer);
+                const normalizedCorrectAnswer = normalizeAnswer(q.answer);
+                
+                // Compare the normalized answers for case-insensitivity
+                const isCorrect = isAnswered && normalizedUserAnswer === normalizedCorrectAnswer;
+
+                // 1. Update Score and Feedback
+                if (isCorrect) {
+                    correctCount++;
+                    feedbackSpan.innerHTML = '<i class="fa-solid fa-check text-green-600"></i>'; 
+                } else {
+                    feedbackSpan.innerHTML = '<i class="fa-solid fa-xmark text-red-600"></i>'; 
+                }
+
+                // 2. Show correct answer (if wrong or if they skipped)
+                if (!isCorrect) {
+                    // Show correct answer and the time code from the video
+                    correctAnswerP.innerHTML = `<strong>Correct Answer:</strong> ${q.answer} <span class="text-gray-500 text-xs">(Watch near ${q.time})</span>`;
+                    correctAnswerP.classList.remove('hidden');
+                    correctAnswerP.classList.add('text-red-500');
+                } else {
+                    correctAnswerP.classList.add('hidden');
+                }
+
+                // 3. Highlight the user's selected/entered answer and disable inputs
+                const inputs = questionElement.querySelectorAll('input');
+                inputs.forEach(input => input.disabled = true);
+
+                if (userAnswer !== null && isAnswered) {
+                    if (q.type === 'tf') {
+                        const selectedRadio = form.querySelector(`input[name="${inputName}"][value="${userAnswer}"]`);
+                        if (selectedRadio) {
+                            const label = selectedRadio.nextElementSibling;
+                            if (label) {
+                                // Add styling based on correctness
+                                label.classList.add(isCorrect ? 'correct-label' : 'incorrect-label', 'border-4', 'font-extrabold');
+                                label.classList.remove('border-gray-300', 'hover:border-orange-500');
+                                label.style.color = isCorrect ? '#065f46' : '#991b1b'; // Dark green/red text
+                            }
+                        }
+                    } else if (q.type === 'fitb') {
+                        const textInput = form.querySelector(`input[name="${inputName}"]`);
+                        if (textInput) {
+                            textInput.classList.add(isCorrect ? 'bg-green-50' : 'bg-red-50', isCorrect ? 'border-green-500' : 'border-red-500');
+                            textInput.classList.remove('focus:ring-orange-500', 'focus:border-orange-500');
+                        }
+                    }
+                }
+
+                feedbackSpan.classList.remove('opacity-0');
+            });
+
+            // 5. Update global score with required style
+            scoreText.textContent = `${correctCount} / ${totalQuestions}`;
+            scoreContainer.classList.remove('hidden');
+
+            // 6. Final UI changes
+            submitButton.disabled = true;
+            submitButton.textContent = 'Results Shown - Review Your Answers';
+            submitButton.classList.remove('bg-orange-600', 'hover:bg-orange-700', 'transform', 'hover:scale-105');
+            submitButton.classList.add('bg-gray-400');
+            isSubmitted = true;
+        };
+
+        // Initialize the quiz
+        window.onload = () => {
+            renderQuestions();
+            form.addEventListener('submit', checkAnswers);
+            
+            // Update initial score display
+            scoreText.textContent = `0 / ${totalQuestions}`;
+        };
+    </script>
+
+</body>
+</html>
